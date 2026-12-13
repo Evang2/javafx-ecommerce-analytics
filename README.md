@@ -15,7 +15,7 @@ A desktop application built with JavaFX that provides an analytics dashboard for
 
 ## 🛠 Technologies
 
-- Java 17+
+- JDK 22
 - JavaFX 22 (Controls & FXML)
 - Maven (project build and dependency management)
 
@@ -33,14 +33,15 @@ A desktop application built with JavaFX that provides an analytics dashboard for
 
 ```bash
 git clone https://github.com/Evang2/javafx-ecommerce-analytics.git
-cd javafx-ecommerce-analytics/Dashboard2
+cd javafx-ecommerce-analytics
 ```
 
-2. Run with Maven:
-````
+2. Check that Maven uses JDK 22, then launch from the directory containing [pom.xml](pom.xml).
+```bash
+mvn -version
 mvn clean javafx:run
-````
-Ensure you have Java 17+ and Maven installed.
+```
+Ensure you have JDK 22 and Maven installed.
 
 ## 📸 Screenshots
 ![image](https://github.com/user-attachments/assets/b703c561-80ed-4edc-9fb0-a5b6a7e99a1b)
